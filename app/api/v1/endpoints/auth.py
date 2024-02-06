@@ -134,3 +134,4 @@ async def get_me(
     Returns the authenticated user's profile information.
     """
     return current_user
+

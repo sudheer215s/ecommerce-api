@@ -274,3 +274,4 @@ class CartItemRepository(BaseRepository[CartItem]):
 
         await self.session.flush()
         return count
+
