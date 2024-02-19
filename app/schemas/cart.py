@@ -156,3 +156,4 @@ class RedisCart(BaseModel):
     updated_at: str  # ISO format timestamp
     user_id: str | None = None
     session_id: str | None = None
+
