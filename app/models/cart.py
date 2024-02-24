@@ -189,3 +189,4 @@ class CartItem(BaseModel):
         return self.variant.get_effective_price()
 
 
+
