@@ -1,0 +1,54 @@
+Generic single-database configuration with async support.
+
+# Alembic Migrations
+
+This directory contains database migration scripts managed by Alembic.
+
+## Common Commands
+
+### Create a new migration (auto-generate from models)
+```bash
+alembic revision --autogenerate -m "description of changes"
+```
+
+### Create a blank migration
+```bash
+alembic revision -m "description of changes"
+```
+
+### Apply all pending migrations
+```bash
+alembic upgrade head
+```
+
+### Revert last migration
+```bash
+alembic downgrade -1
+```
+
+### Show current migration version
+```bash
+alembic current
+```
+
+### Show migration history
+```bash
+alembic history
+```
+
+### Upgrade to specific revision
+```bash
+alembic upgrade <revision_id>
+```
+
+### Downgrade to specific revision
+```bash
+alembic downgrade <revision_id>
+```
+
+## Notes
+
+- Always review auto-generated migrations before applying
+- Test migrations in development before running in production
+- Keep migrations small and focused
+- Never edit applied migrations - create new ones instead

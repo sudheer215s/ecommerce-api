@@ -157,3 +157,4 @@ class RedisCart(BaseModel):
     user_id: str | None = None
     session_id: str | None = None
 
+
