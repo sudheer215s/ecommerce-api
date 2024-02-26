@@ -187,3 +187,4 @@ class CartItem(BaseModel):
         if not self.variant:
             return None
         return self.variant.get_effective_price()
+
