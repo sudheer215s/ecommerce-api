@@ -1,0 +1,54 @@
+.
+├── .dockerignore
+├── .env
+├── .env.example
+├── .gitignore
+├── .pre-commit-config.yaml
+├── alembic
+│   ├── env.py
+│   ├── README
+│   ├── script.py.mako
+│   └── versions
+│       └── 2025_01_11_1500-001_initial_migration.py
+├── alembic.ini
+├── app
+│   ├── __init__.py
+│   ├── api
+│   │   ├── __init__.py
+│   │   └── v1
+│   ├── config.py
+│   ├── core
+│   │   ├── __init__.py
+│   │   └── security.py
+│   ├── database.py
+│   ├── dependencies.py
+│   ├── main.py
+│   ├── models
+│   │   ├── __init__.py
+│   │   ├── base.py
+│   │   └── user.py
+│   ├── repositories
+│   ├── schemas
+│   │   ├── __init__.py
+│   │   └── user.py
+│   └── services
+│       ├── __init__.py
+│       └── auth_service.py
+├── CHECKLIST.md
+├── DEVELOPMENT_PLAN.md
+├── docker-compose.yml
+├── Dockerfile
+├── Makefile
+├── PHASE1_SUMMARY.md
+├── poetry.lock
+├── PROJECT_TREE.txt
+├── pyproject.toml
+├── quickstart.sh
+├── README.md
+├── SETUP.md
+└── tests
+    ├── __init__.py
+    ├── conftest.py
+    └── test_auth.py
+
+12 directories, 40 files
