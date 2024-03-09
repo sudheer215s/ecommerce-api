@@ -457,3 +457,4 @@ class ProductService:
 
         await self.category_repo.delete(category_id, soft=True)
         await self.db.commit()
+
