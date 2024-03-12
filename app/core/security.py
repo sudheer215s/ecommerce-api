@@ -154,3 +154,4 @@ def verify_token_type(payload: dict[str, Any], expected_type: str) -> bool:
         True if token type matches, False otherwise
     """
     return payload.get("type") == expected_type
+

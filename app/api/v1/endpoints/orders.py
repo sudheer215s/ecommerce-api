@@ -293,3 +293,4 @@ async def get_recent_orders(
 
     return [OrderSummary.model_validate(order) for order in orders]
 
+
