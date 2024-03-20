@@ -85,3 +85,4 @@ def admin_user_data() -> dict[str, str]:
         "full_name": "Admin User",
         "password": "adminpassword123",
     }
+

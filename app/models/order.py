@@ -421,3 +421,4 @@ class OrderStatusHistory(BaseModel):
     def __repr__(self) -> str:
         """String representation."""
         return f"<OrderStatusHistory {self.status.value} at {self.created_at}>"
+
