@@ -478,3 +478,4 @@ class ProductRepository(BaseRepository[Product]):
             ).decode("utf-8")
 
         return products, next_cursor
+

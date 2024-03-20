@@ -191,3 +191,4 @@ async def get_session_id(
 
     # Generate new session ID (UUID-based)
     return str(uuid.uuid4())
+
