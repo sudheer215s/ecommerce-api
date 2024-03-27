@@ -518,3 +518,4 @@ class Inventory(BaseModel):
             self.quantity -= quantity
             return True
         return False
+
