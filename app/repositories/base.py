@@ -261,3 +261,4 @@ class BaseRepository(Generic[ModelType]):
             field = getattr(self.model, sort_by)
             stmt = stmt.order_by(field.desc() if order == "desc" else field.asc())
         return stmt
+
