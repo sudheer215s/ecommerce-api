@@ -422,3 +422,4 @@ class OrderStatusHistory(BaseModel):
         """String representation."""
         return f"<OrderStatusHistory {self.status.value} at {self.created_at}>"
 
+
