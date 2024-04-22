@@ -276,3 +276,4 @@ class ImageService:
             "content_type": file.content_type,
             "size": file.size,
         }
+
