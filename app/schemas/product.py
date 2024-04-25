@@ -339,3 +339,4 @@ class CursorPaginatedProductResponse(BaseModel):
 # Update CategoryTree to avoid forward reference issues
 CategoryTree.model_rebuild()
 
+
