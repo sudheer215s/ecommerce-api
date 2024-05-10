@@ -224,3 +224,4 @@ class PaymentEvent(BaseModel):
         """String representation."""
         return f"<PaymentEvent {self.provider_event_id} - {self.event_type.value}>"
 
+
