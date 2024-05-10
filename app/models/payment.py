@@ -223,3 +223,4 @@ class PaymentEvent(BaseModel):
     def __repr__(self) -> str:
         """String representation."""
         return f"<PaymentEvent {self.provider_event_id} - {self.event_type.value}>"
+
